@@ -60,7 +60,7 @@ food-fiesta/
 
 ## Live Demo
 
-https://yourusername.github.io/food-fiesta/
+file:///C:/Users/hp/index.html
 
 ## Project Information
 
