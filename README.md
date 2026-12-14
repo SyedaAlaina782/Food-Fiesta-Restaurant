@@ -60,7 +60,7 @@ food-fiesta/
 
 ## Live Demo
 
-file:///C:/Users/hp/index.html
+C:/Users/hp/index.html
 
 ## Project Information
 
