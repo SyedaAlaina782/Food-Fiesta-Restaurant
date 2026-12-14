@@ -1,0 +1,49 @@
+
+PROJECT: FOOD FIESTA RESTAURANT WEBSITE
+
+PROMPT 1: BUSINESS BRAND IDENTITY
+
+Create a professional restaurant brand named Food Fiesta.
+The restaurant should focus on delicious fast food,
+fresh ingredients and affordable prices.
+Create a catchy slogan and attractive brand identity.
+
+PROMPT 2: WEBSITE CONTENT
+
+Generate professional website content for a restaurant.
+Include Home, About Us, Our Menu, Special Offers
+and Contact Us sections.
+Use simple, attractive and customer-friendly English.
+
+PROMPT 3: FOOD DESCRIPTIONS
+
+Generate descriptions for Cheese Burger, Special Pizza,
+BBQ Platter and Italian Pizza.
+Include attractive descriptions and sample prices
+in Pakistani Rupees.
+
+PROMPT 4: CONTACT INFORMATION
+
+Generate sample contact details for a restaurant
+located in Karachi, Pakistan.
+Include phone number, email and address.
+
+PROMPT 5: WEBSITE DESIGN
+
+Create a responsive restaurant website using HTML5,
+CSS3 and JavaScript.
+Use attractive food colors, modern layouts,
+food cards and mobile-friendly navigation.
+
+PROMPT 6: JAVASCRIPT FUNCTIONALITY
+
+Write JavaScript code for contact form validation.
+Validate name, email and message fields.
+Display a success message using DOM manipulation.
+
+PROMPT 7: GITHUB DOCUMENTATION
+
+Generate a professional README.md file
+with project description, technologies used,
+folder structure, setup instructions
+and GitHub Pages deployment instructions.
